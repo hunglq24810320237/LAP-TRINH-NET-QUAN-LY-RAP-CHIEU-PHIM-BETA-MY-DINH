@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UNG NGOC TRI\\Downloads\\[D16CNPM4].\u1EE8NG NG\u1ECCC TR\u00CD.H\u1ED2 TH\u1ECA NHUNG\\QUAN LY RAP CHIEU PHIM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80CBC4CD-E173-4CA0-96C2-F2179CD1F41C}|GUI\\GUI.csproj|c:\\users\\ung ngoc tri\\downloads\\[d16cnpm4].\u1EE9ng ng\u1ECDc tr\u00ED.h\u1ED3 th\u1ECB nhung\\quan ly rap chieu phim\\gui\\frmconnectdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80CBC4CD-E173-4CA0-96C2-F2179CD1F41C}|GUI\\GUI.csproj|solutionrelative:gui\\frmconnectdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80CBC4CD-E173-4CA0-96C2-F2179CD1F41C}|GUI\\GUI.csproj|c:\\users\\ung ngoc tri\\downloads\\[d16cnpm4].\u1EE9ng ng\u1ECDc tr\u00ED.h\u1ED3 th\u1ECB nhung\\quan ly rap chieu phim\\gui\\frmconnectdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80CBC4CD-E173-4CA0-96C2-F2179CD1F41C}|GUI\\GUI.csproj|solutionrelative:gui\\frmconnectdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmConnectData.cs",
+              "DocumentMoniker": "C:\\Users\\UNG NGOC TRI\\Downloads\\[D16CNPM4].\u1EE8NG NG\u1ECCC TR\u00CD.H\u1ED2 TH\u1ECA NHUNG\\QUAN LY RAP CHIEU PHIM\\GUI\\frmConnectData.cs",
+              "RelativeDocumentMoniker": "GUI\\frmConnectData.cs",
+              "ToolTip": "C:\\Users\\UNG NGOC TRI\\Downloads\\[D16CNPM4].\u1EE8NG NG\u1ECCC TR\u00CD.H\u1ED2 TH\u1ECA NHUNG\\QUAN LY RAP CHIEU PHIM\\GUI\\frmConnectData.cs",
+              "RelativeToolTip": "GUI\\frmConnectData.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwCwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-16T11:59:37.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmConnectData.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\UNG NGOC TRI\\Downloads\\[D16CNPM4].\u1EE8NG NG\u1ECCC TR\u00CD.H\u1ED2 TH\u1ECA NHUNG\\QUAN LY RAP CHIEU PHIM\\GUI\\frmConnectData.cs",
+              "RelativeDocumentMoniker": "GUI\\frmConnectData.cs",
+              "ToolTip": "C:\\Users\\UNG NGOC TRI\\Downloads\\[D16CNPM4].\u1EE8NG NG\u1ECCC TR\u00CD.H\u1ED2 TH\u1ECA NHUNG\\QUAN LY RAP CHIEU PHIM\\GUI\\frmConnectData.cs [Design]",
+              "RelativeToolTip": "GUI\\frmConnectData.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-16T11:59:24.309Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
