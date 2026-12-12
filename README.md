@@ -28,7 +28,7 @@ Báo cáo kết thúc môn **Lập trình .NET** — ứng dụng desktop C# Win
 | STT | Họ và tên | Mã sinh viên | Phụ trách |
 |---|---|---|---|
 | 1 | Lê Quang Hưng | 24810320237 | Hệ thống, Nhân sự, Khách hàng & Báo cáo doanh thu |
-| 2 | Cấn Văn Hiếu | _(bổ sung)_ | Dữ liệu rạp phim, Lịch chiếu & Bán vé |
+| 2 | Cấn Văn Hiếu | 24810320127 | Dữ liệu rạp phim, Lịch chiếu & Bán vé |
 
 ## 3. Phân công công việc
 
